@@ -4,12 +4,12 @@ A collection of data science and analytics projects covering statistical modelin
 
 ## Table of Projects
 
-| Project | Description | Tech Stack | Location |
+| Project | Description | Tech Stack | Folder |
 | :--- | :--- | :--- | :--- |
 | **Trends in High School GPAs** | Exploratory analysis evaluating GPA distributions and regional trends. | Python, Pandas, Matplotlib | [`microproject-01`](./microproject-01-trends-in-high-school-gpas) |
 | **Image Steganography** | Pixel-level data extraction and hidden payload encoding in images. | Python, OpenCV, NumPy | [`microproject-09`](./microproject-09-image-steganography) |
 | **Chess Elo System** | Statistical modeling and predictive accuracy analysis of Elo ratings. | Python, SciPy, Statsmodels | [`microproject-10`](./microproject-10-chess-and-the-elo-system) |
-| **Housing Prices & Economic Conditions** | Integrated five datasets to investigate relationships between housing values, household income, unemployment, and mortgage rates across 50 U.S. states from 2015–2024. | Python, Pandas, NumPy, Matplotlib | [IS477 Group Project](https://github.com/beneemen/BBAK-project1-IS477) |
+| **Housing Prices & Economic Conditions** | Integrated five datasets to investigate relationships between housing values, household income, unemployment, and mortgage rates across 50 U.S. states from 2015–2024. | Python, Pandas, NumPy, Matplotlib | [`housing-prices-economic-conditions`](./projects/housing-prices-economic-conditions) |
 
 ---
 
@@ -17,11 +17,13 @@ A collection of data science and analytics projects covering statistical modelin
 
 **Course:** IS 477 – Data Science Project
 
-**Repository:** [BBAK-project1-IS477](https://github.com/beneemen/BBAK-project1-IS477)
+**Project Folder:** [`projects/housing-prices-economic-conditions`](./projects/housing-prices-economic-conditions)
+
+**Original Group Repository:** [BBAK-project1-IS477](https://github.com/beneemen/BBAK-project1-IS477)
 
 ### Overview
 
-This project investigates the relationships between housing prices and economic conditions across the United States. It combines five datasets from Zillow Research, the U.S. Census Bureau, and the Federal Reserve Economic Data (FRED) to examine median household income, unemployment rates, mortgage rates, and typical home values across 50 states from 2015 through 2024.
+This project investigates the relationships between housing prices and economic conditions across the United States. It combines five datasets from Zillow Research, the U.S. Census Bureau, and Federal Reserve Economic Data (FRED) to examine median household income, unemployment rates, mortgage rates, and typical home values across 50 states from 2015 through 2024.
 
 The project uses a multi-step data pipeline to collect, clean, integrate, analyze, and assess the quality of the resulting dataset.
 
@@ -52,11 +54,11 @@ Python, Pandas, NumPy, SciPy, Matplotlib, Jupyter Notebook, Git, and GitHub.
 
 2. **Browse the projects:**
 
-   Each project contains its own files, documentation, and instructions for running the analysis.
+   Open the `projects/` directory to explore the individual project folders. Each project contains its own files and documentation.
 
-3. **Explore the group project:**
+3. **Explore the housing project:**
 
-   The housing prices and economic conditions project is maintained in its own repository. Visit the [IS477 Project Repository](https://github.com/beneemen/BBAK-project1-IS477) for its source code, data pipeline, and documentation.
+   Navigate to `projects/housing-prices-economic-conditions/` to view the source code, data pipeline, and project documentation.
 
 ---
 
